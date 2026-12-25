@@ -12,7 +12,7 @@ Java · C# · ASP.NET MVC · SQL · HTML/CSS
 - **Oto kiralama sistemi (ASP.NET MVC):** Araç, müşteri ve kiralama yönetimi, grup projesi
 
 ## Şu an
-Derslerime ve kendimi geliştirmeye odaklanıyorum. İleride gönüllü staj
-fırsatlarını değerlendirmek isterim.
+Derslerime ve kendimi geliştirmeye odaklanıyorum. Şu sıralar gönüllü staj
+fırsatlarına açığım.
 
 📫 [LinkedIn](https://www.linkedin.com/in/mehmetkayracemilo%C4%9Flu/)
