@@ -1,8 +1,8 @@
 # Merhaba, ben Mehmet Kayra Cemiloğlu 👋
 
 Yazılım Mühendisliği 2. sınıf öğrencisiyim.
-Web, oyun, mobil uygulama ve yapay zekaya ilgi duyuyorum. Hangi alanda
-ilerleyeceğimi hâlâ keşfediyor, bu sırada projeler yaparak öğreniyorum.
+En çok oyun geliştirme ve siber güvenliğe ilgi duyuyorum. Web, mobil uygulama ve
+yapay zekayı da keşfediyor, bu sırada projeler yaparak öğreniyorum.
 
 ## Öğrendiğim teknolojiler
 Java · C# · ASP.NET MVC · SQL · HTML/CSS
